@@ -7,6 +7,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.6.0] - 2026-11-29
+
 ### Changed
 
 - Upgrade J2CL Maven plugin from 0.23.9 to 0.24.3 (new group ID `org.treblereel.j2cl.plugin`)
@@ -1517,7 +1519,8 @@ Switch to Apache2 license
 - for dependency upgrades
 -->
 
-[Unreleased]: https://github.com/hal/elemento/compare/v2.5.14...HEAD
+[Unreleased]: https://github.com/hal/elemento/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/hal/elemento/compare/v2.5.14...v2.6.0
 [2.5.14]: https://github.com/hal/elemento/compare/v2.5.13...v2.5.14
 [2.5.13]: https://github.com/hal/elemento/compare/v2.5.12...v2.5.13
 [2.5.12]: https://github.com/hal/elemento/compare/v2.5.11...v2.5.12
