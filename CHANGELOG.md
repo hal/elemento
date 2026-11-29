@@ -7,6 +7,13 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Upgrade J2CL Maven plugin from 0.23.9 to 0.24.3 (new group ID `org.treblereel.j2cl.plugin`)
+- Upgrade samples to PatternFly Java 0.16.1
+- Upgrade samples to Vite+ 1.8.0 and pnpm 12.23.0
+- Upgrade docs to VitePress 2.0.0-alpha.21 with Vite+
+
 ## [2.5.14] - 2026-11-12
 
 ### Changed
