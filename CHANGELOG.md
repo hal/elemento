@@ -11,6 +11,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - Move the repository to the new GitHub organization [elemento-java](https://github.com/elemento-java)
 - Move the documentation to its own repository [elemento-java.github.io](https://github.com/elemento-java/elemento-java.github.io). The documentation is now available at https://elemento-java.github.io/
+- Upgrade samples to PatternFly Java 0.17.0
+
+### Fixed
+
+- Build samples for the new base path `/samples/`
 
 ## [2.6.0] - 2026-11-29
 
