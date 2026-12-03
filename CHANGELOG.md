@@ -7,6 +7,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.6.1] - 2026-12-03
+
 ### Changed
 
 - Move the repository to the new GitHub organization [elemento-java](https://github.com/elemento-java)
@@ -1529,7 +1531,8 @@ Switch to Apache2 license
 - for dependency upgrades
 -->
 
-[Unreleased]: https://github.com/elemento-java/elemento/compare/v2.6.0...HEAD
+[Unreleased]: https://github.com/elemento-java/elemento/compare/v2.6.1...HEAD
+[2.6.1]: https://github.com/elemento-java/elemento/compare/v2.6.0...v2.6.1
 [2.6.0]: https://github.com/elemento-java/elemento/compare/v2.5.14...v2.6.0
 [2.5.14]: https://github.com/elemento-java/elemento/compare/v2.5.13...v2.5.14
 [2.5.13]: https://github.com/elemento-java/elemento/compare/v2.5.12...v2.5.13
