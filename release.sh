@@ -149,8 +149,7 @@ done
 
 msg ""
 ./versionBump.sh "${FINAL_VERSION}"
-msg "Update README & changelog"
-sed -i '' -E "s/<version>[0-9]+\.[0-9]+\.[0-9]+.*<\/version>/<version>$FINAL_VERSION<\/version>/" docs/*.md
+msg "Update changelog"
 mvn --quiet -DskipModules keepachangelog:release &> /dev/null
 msg "Push changes"
 git commit --quiet -am "Release ${RELEASE_VERSION}"
@@ -162,4 +161,4 @@ git push --quiet --tags origin main &> /dev/null
 msg "Push changes"
 git commit --quiet -am "Next is ${NEXT_VERSION}"
 git push --quiet origin main &> /dev/null
-msg "Done. Watch the release workflow at https://github.com/hal/elemento/actions/workflows/release.yml"
+msg "Done. Watch the release workflow at https://github.com/elemento-java/elemento/actions/workflows/release.yml"

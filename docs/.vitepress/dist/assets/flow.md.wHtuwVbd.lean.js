@@ -1,0 +1,1 @@
+import{U as e,W as t,nt as n,t as r}from"./chunks/framework.rIucyUMR.js";var i=JSON.parse(`{"title":"Flow","description":"","frontmatter":{},"headers":[],"relativePath":"flow.md","filePath":"flow.md"}`),a={name:`flow.md`};function o(r,i,a,o,s,c){return n(),e(`div`,null,[...i[0]||=[t("",14)]])}var s=r(a,[[`render`,o]]);export{i as __pageData,s as default};
