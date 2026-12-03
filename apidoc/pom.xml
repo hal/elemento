@@ -175,7 +175,7 @@
                     <docfilessubdirs>true</docfilessubdirs>
                     <failOnError>false</failOnError>
                     <links>
-                        <link>https://hal.github.io/elemento/apidocs/</link>
+                        <link>https://elemento-java.github.io/apidocs/</link>
                         <link>https://www.gwtproject.org/javadoc/latest/</link>
                         <link>https://javadoc.io/doc/org.gwtproject.event/gwt-event/${version.gwt.event}/</link>
                         <link>https://javadoc.io/doc/org.gwtproject.safehtml/gwt-safehtml/${version.gwt.safehtml}/</link>

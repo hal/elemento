@@ -1,1 +1,0 @@
-import{U as e,W as t,nt as n,t as r}from"./chunks/framework.rIucyUMR.js";var i=JSON.parse(`{"title":"Manipulate the DOM Tree","description":"","frontmatter":{},"headers":[],"relativePath":"dom.md","filePath":"dom.md"}`),a={name:`dom.md`};function o(r,i,a,o,s,c){return n(),e(`div`,null,[...i[0]||=[t("",4)]])}var s=r(a,[[`render`,o]]);export{i as __pageData,s as default};
