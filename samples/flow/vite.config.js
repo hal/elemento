@@ -46,7 +46,7 @@ export default defineConfig({
         options: { typeAware: true, typeCheck: true },
     },
     root: "src/web",
-    base: "/elemento/samples/flow/",
+    base: "/samples/flow/",
     plugins: lazyPlugins(() => [serveGwt()]),
     css: {
         transformer: "postcss",

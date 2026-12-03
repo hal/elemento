@@ -46,7 +46,7 @@ export default defineConfig({
         options: { typeAware: true, typeCheck: true },
     },
     root: "src/web",
-    base: "/elemento/samples/todo/j2cl/",
+    base: "/samples/todo/j2cl/",
     plugins: lazyPlugins(() => [serveJ2cl()]),
     build: {
         outDir: resolve(import.meta.dirname, "target/todo"),

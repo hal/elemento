@@ -40,7 +40,7 @@ public class HomePage implements Page {
         return singletonList(section()
                 .add(h(1).text("Red Hot Chilli Peppers Discography"))
                 .add(p().add("This example demonstrates how to use Elemento's ")
-                        .add(a("https://hal.github.io/elemento/router.html", "documentation").text("router"))
+                        .add(a("https://elemento-java.github.io/router.html", "documentation").text("router"))
                         .add(". Therefore the discography of the Red Hot Chili Peppers is used (obviously one of the developers is a big RHCP fan 🤘). Have fun browsing through the albums (and don't forget to look under the bridge)."))
                 .add(p().add(
                         "Since this is a router demo you can click on the links to browse through the albums, but also use the browser's back and forward buttons. The demo defines these routes:"))
@@ -50,7 +50,7 @@ public class HomePage implements Page {
                         .add(li().add(code("/records/:from/:to")))
                         .add(li().add(code("/record/:id"))))
                 .add(p().add("Take a look at the ")
-                        .add(a("https://github.com/hal/elemento/tree/main/samples/music/src/main/java/org/jboss/elemento/sample/music",
+                        .add(a("https://github.com/elemento-java/elemento/tree/main/samples/music/src/main/java/org/jboss/elemento/sample/music",
                                 "documentation")
                                 .text("source code"))
                         .add(" for more information."))
