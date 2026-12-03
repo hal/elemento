@@ -1,0 +1,1 @@
+import{U as e,W as t,nt as n,t as r}from"./chunks/framework.rIucyUMR.js";var i=JSON.parse(`{"title":"Router","description":"","frontmatter":{},"headers":[],"relativePath":"router.md","filePath":"router.md"}`),a={name:`router.md`};function o(r,i,a,o,s,c){return n(),e(`div`,null,[...i[0]||=[t("",38)]])}var s=r(a,[[`render`,o]]);export{i as __pageData,s as default};

@@ -47,7 +47,7 @@ export default defineConfig({
         ignorePatterns: ["**/*.externs.js"],
     },
     root: "src/web",
-    base: "/elemento/samples/music/",
+    base: "/samples/music/",
     plugins: lazyPlugins(() => [serveJ2cl()]),
     server: {
         port: 1234,

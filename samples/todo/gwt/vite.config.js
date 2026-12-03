@@ -46,7 +46,7 @@ export default defineConfig({
         options: { typeAware: true, typeCheck: true },
     },
     root: "src/web",
-    base: "/elemento/samples/todo/gwt/",
+    base: "/samples/todo/gwt/",
     plugins: lazyPlugins(() => [serveGwt()]),
     build: {
         outDir: resolve(import.meta.dirname, "target/todo"),

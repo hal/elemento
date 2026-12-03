@@ -24,7 +24,7 @@ export default defineConfig({
         options: { typeAware: true, typeCheck: true },
     },
     root: "src/web",
-    base: "/elemento/samples/",
+    base: "/samples/",
     build: {
         outDir: resolve(import.meta.dirname, "target/samples"),
         emptyOutDir: false,
