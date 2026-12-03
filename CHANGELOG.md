@@ -286,8 +286,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Added
 
 - New module `elemento-intl` with support of the [Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl) JavaScript API
-  - [Getting started](https://hal.github.io/elemento/intl.html)
-  - [API documentation](https://hal.github.io/elemento/apidocs/org/jboss/elemento/intl/package-summary.html)
+  - [Getting started](https://elemento-java.github.io/intl.html)
+  - [API documentation](https://elemento-java.github.io/apidocs/org/jboss/elemento/intl/package-summary.html)
 
 ## [2.3.2] - 2025-10-31
 
@@ -306,7 +306,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 
 - Elemento now requires Java 21.\
-  GWT applications can still be used with Elemento: If you use the [GWT Maven plugin](https://tbroyer.github.io/gwt-maven-plugin/index.html), set the `sourceLevel` to the according language level. See the [flow sample](https://github.com/hal/elemento/blob/main/samples/flow/pom.xml#L98) for an example.
+  GWT applications can still be used with Elemento: If you use the [GWT Maven plugin](https://tbroyer.github.io/gwt-maven-plugin/index.html), set the `sourceLevel` to the according language level. See the [flow sample](https://github.com/elemento-java/elemento/blob/main/samples/flow/pom.xml#L98) for an example.
 
 ### Upgrades
 
@@ -330,7 +330,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Added
 
 - Add `Role` enum and `ElementAttributeMethods.role(Role)` and `ElementAttributeMethods.role(String)` methods
-- Add a [sample](https://hal.github.io/elemento/samples/flow/) application to showcase the router
+- Add a [sample](https://elemento-java.github.io/samples/flow/) application to showcase the router
 
 ### Fixed
 
@@ -461,7 +461,7 @@ introduces a common naming pattern for interfaces and classes:
     - `HTMLInputElementBuilder`
     - `SVGContainerBuilder`
 
-See https://hal.github.io/elemento/builder-api.html#classes-and-interfaces for more information.
+See https://elemento-java.github.io/builder-api.html#classes-and-interfaces for more information.
 
 ### Changed
 
@@ -970,7 +970,7 @@ Not an official release - please don't use!
 
 ### Changed
 
-- Add [code snippets](https://openjdk.org/jeps/413) to the [API documentation](https://hal.github.io/elemento/).
+- Add [code snippets](https://openjdk.org/jeps/413) to the [API documentation](https://elemento-java.github.io/).
 
 ## [1.0.14] - 2023-08-20
 
@@ -1363,7 +1363,7 @@ the API for Elemento 1.0.
 ## [0.8.1] - 2018-03-26
 
 No code changes compared to 0.8.0, but implements the new versions & branches as outlined in
-the [J2CL / GWT3 documentation](https://github.com/hal/elemento#j2cl--gwt3.
+the [J2CL / GWT3 documentation](https://github.com/elemento-java/elemento#j2cl--gwt3.
 
 ## [0.8.0] - 2018-03-22
 
@@ -1524,138 +1524,138 @@ Switch to Apache2 license
 - for dependency upgrades
 -->
 
-[Unreleased]: https://github.com/hal/elemento/compare/v2.6.0...HEAD
-[2.6.0]: https://github.com/hal/elemento/compare/v2.5.14...v2.6.0
-[2.5.14]: https://github.com/hal/elemento/compare/v2.5.13...v2.5.14
-[2.5.13]: https://github.com/hal/elemento/compare/v2.5.12...v2.5.13
-[2.5.12]: https://github.com/hal/elemento/compare/v2.5.11...v2.5.12
-[2.5.11]: https://github.com/hal/elemento/compare/v2.5.10...v2.5.11
-[2.5.10]: https://github.com/hal/elemento/compare/v2.5.9...v2.5.10
-[2.5.9]: https://github.com/hal/elemento/compare/v2.5.8...v2.5.9
-[2.5.8]: https://github.com/hal/elemento/compare/v2.5.7...v2.5.8
-[2.5.7]: https://github.com/hal/elemento/compare/v2.5.6...v2.5.7
-[2.5.6]: https://github.com/hal/elemento/compare/v2.5.5...v2.5.6
-[2.5.5]: https://github.com/hal/elemento/compare/v2.5.4...v2.5.5
-[2.5.4]: https://github.com/hal/elemento/compare/v2.5.3...v2.5.4
-[2.5.3]: https://github.com/hal/elemento/compare/v2.5.2...v2.5.3
-[2.5.2]: https://github.com/hal/elemento/compare/v2.5.1...v2.5.2
-[2.5.1]: https://github.com/hal/elemento/compare/v2.5.0...v2.5.1
-[2.5.0]: https://github.com/hal/elemento/compare/v2.4.11...v2.5.0
-[2.4.11]: https://github.com/hal/elemento/compare/v2.4.10...v2.4.11
-[2.4.10]: https://github.com/hal/elemento/compare/v2.4.9...v2.4.10
-[2.4.9]: https://github.com/hal/elemento/compare/v2.4.8...v2.4.9
-[2.4.8]: https://github.com/hal/elemento/compare/v2.4.7...v2.4.8
-[2.4.7]: https://github.com/hal/elemento/compare/v2.4.6...v2.4.7
-[2.4.6]: https://github.com/hal/elemento/compare/v2.4.5...v2.4.6
-[2.4.5]: https://github.com/hal/elemento/compare/v2.4.4...v2.4.5
-[2.4.4]: https://github.com/hal/elemento/compare/v2.4.3...v2.4.4
-[2.4.3]: https://github.com/hal/elemento/compare/v2.4.2...v2.4.3
-[2.4.2]: https://github.com/hal/elemento/compare/v2.4.1...v2.4.2
-[2.4.1]: https://github.com/hal/elemento/compare/v2.4.0...v2.4.1
-[2.4.0]: https://github.com/hal/elemento/compare/v2.3.2...v2.4.0
-[2.3.2]: https://github.com/hal/elemento/compare/v2.3.1...v2.3.2
-[2.3.1]: https://github.com/hal/elemento/compare/v2.3.0...v2.3.1
-[2.3.0]: https://github.com/hal/elemento/compare/v2.2.2...v2.3.0
-[2.2.2]: https://github.com/hal/elemento/compare/v2.2.1...v2.2.2
-[2.2.1]: https://github.com/hal/elemento/compare/v2.2.0...v2.2.1
-[2.2.0]: https://github.com/hal/elemento/compare/v2.1.0...v2.2.0
-[2.1.0]: https://github.com/hal/elemento/compare/v2.0.5...v2.1.0
-[2.0.5]: https://github.com/hal/elemento/compare/v2.0.4...v2.0.5
-[2.0.4]: https://github.com/hal/elemento/compare/v2.0.3...v2.0.4
-[2.0.3]: https://github.com/hal/elemento/compare/v2.0.2...v2.0.3
-[2.0.2]: https://github.com/hal/elemento/compare/v2.0.1...v2.0.2
-[2.0.1]: https://github.com/hal/elemento/compare/v2.0.0...v2.0.1
-[2.0.0]: https://github.com/hal/elemento/compare/v1.7.6...v2.0.0
-[1.7.6]: https://github.com/hal/elemento/compare/v1.7.5...v1.7.6
-[1.7.5]: https://github.com/hal/elemento/compare/v1.7.4...v1.7.5
-[1.7.4]: https://github.com/hal/elemento/compare/v1.7.3...v1.7.4
-[1.7.3]: https://github.com/hal/elemento/compare/v1.7.2...v1.7.3
-[1.7.2]: https://github.com/hal/elemento/compare/v1.7.1...v1.7.2
-[1.7.1]: https://github.com/hal/elemento/compare/v1.7.0...v1.7.1
-[1.7.0]: https://github.com/hal/elemento/compare/v1.6.11...v1.7.0
-[1.6.11]: https://github.com/hal/elemento/compare/v1.6.10...v1.6.11
-[1.6.10]: https://github.com/hal/elemento/compare/v1.6.9...v1.6.10
-[1.6.9]: https://github.com/hal/elemento/compare/v1.6.8...v1.6.9
-[1.6.8]: https://github.com/hal/elemento/compare/v1.6.7...v1.6.8
-[1.6.7]: https://github.com/hal/elemento/compare/v1.6.6...v1.6.7
-[1.6.6]: https://github.com/hal/elemento/compare/v1.6.5...v1.6.6
-[1.6.5]: https://github.com/hal/elemento/compare/v1.6.4...v1.6.5
-[1.6.4]: https://github.com/hal/elemento/compare/v1.6.3...v1.6.4
-[1.6.3]: https://github.com/hal/elemento/compare/v1.6.2...v1.6.3
-[1.6.2]: https://github.com/hal/elemento/compare/v1.6.1...v1.6.2
-[1.6.1]: https://github.com/hal/elemento/compare/v1.6.0...v1.6.1
-[1.6.0]: https://github.com/hal/elemento/compare/v1.5.1...v1.6.0
-[1.5.1]: https://github.com/hal/elemento/compare/v1.5.0...v1.5.1
-[1.5.0]: https://github.com/hal/elemento/compare/v1.4.12...v1.5.0
-[1.4.12]: https://github.com/hal/elemento/compare/v1.4.11...v1.4.12
-[1.4.11]: https://github.com/hal/elemento/compare/v1.4.10...v1.4.11
-[1.4.10]: https://github.com/hal/elemento/compare/v1.4.9...v1.4.10
-[1.4.9]: https://github.com/hal/elemento/compare/v1.4.8...v1.4.9
-[1.4.8]: https://github.com/hal/elemento/compare/v1.4.7...v1.4.8
-[1.4.7]: https://github.com/hal/elemento/compare/v1.4.6...v1.4.7
-[1.4.6]: https://github.com/hal/elemento/compare/v1.4.5...v1.4.6
-[1.4.5]: https://github.com/hal/elemento/compare/v1.4.4...v1.4.5
-[1.4.4]: https://github.com/hal/elemento/compare/v1.4.3...v1.4.4
-[1.4.3]: https://github.com/hal/elemento/compare/v1.4.2...v1.4.3
-[1.4.2]: https://github.com/hal/elemento/compare/v1.4.1...v1.4.2
-[1.4.1]: https://github.com/hal/elemento/compare/v1.4.0...v1.4.1
-[1.4.0]: https://github.com/hal/elemento/compare/v1.3.3...v1.4.0
-[1.3.3]: https://github.com/hal/elemento/compare/v1.3.2...v1.3.3
-[1.3.2]: https://github.com/hal/elemento/compare/v1.3.1...v1.3.2
-[1.3.1]: https://github.com/hal/elemento/compare/v1.3.0...v1.3.1
-[1.3.0]: https://github.com/hal/elemento/compare/v1.2.13...v1.3.0
-[1.2.13]: https://github.com/hal/elemento/compare/v1.2.12...v1.2.13
-[1.2.12]: https://github.com/hal/elemento/compare/v1.2.11...v1.2.12
-[1.2.11]: https://github.com/hal/elemento/compare/v1.2.10...v1.2.11
-[1.2.10]: https://github.com/hal/elemento/compare/v1.2.9...v1.2.10
-[1.2.9]: https://github.com/hal/elemento/compare/v1.2.8...v1.2.9
-[1.2.8]: https://github.com/hal/elemento/compare/v1.2.7...v1.2.8
-[1.2.7]: https://github.com/hal/elemento/compare/v1.2.6...v1.2.7
-[1.2.6]: https://github.com/hal/elemento/compare/v1.2.5...v1.2.6
-[1.2.5]: https://github.com/hal/elemento/compare/v1.2.4...v1.2.5
-[1.2.4]: https://github.com/hal/elemento/compare/v1.2.3...v1.2.4
-[1.2.3]: https://github.com/hal/elemento/compare/v1.2.2...v1.2.3
-[1.2.2]: https://github.com/hal/elemento/compare/v1.2.1...v1.2.2
-[1.2.1]: https://github.com/hal/elemento/compare/v1.2.0...v1.2.1
-[1.2.0]: https://github.com/hal/elemento/compare/v1.1.4...v1.2.0
-[1.1.4]: https://github.com/hal/elemento/compare/v1.1.3...v1.1.4
-[1.1.3]: https://github.com/hal/elemento/compare/v1.1.2...v1.1.3
-[1.1.2]: https://github.com/hal/elemento/compare/v1.1.1...v1.1.2
-[1.1.1]: https://github.com/hal/elemento/compare/v1.1.0...v1.1.1
-[1.1.0]: https://github.com/hal/elemento/compare/v1.0.15...v1.1.0
-[1.0.15]: https://github.com/hal/elemento/compare/v1.0.14...v1.0.15
-[1.0.14]: https://github.com/hal/elemento/compare/v1.0.13...v1.0.14
-[1.0.13]: https://github.com/hal/elemento/compare/v1.0.12...v1.0.13
-[1.0.12]: https://github.com/hal/elemento/compare/v1.0.11...v1.0.12
-[1.0.11]: https://github.com/hal/elemento/compare/v1.0.10...v1.0.11
-[1.0.10]: https://github.com/hal/elemento/compare/v1.0.9...v1.0.10
-[1.0.9]: https://github.com/hal/elemento/compare/v1.0.8...v1.0.9
-[1.0.8]: https://github.com/hal/elemento/compare/v1.0.7...v1.0.8
-[1.0.7]: https://github.com/hal/elemento/compare/v1.0.3...v1.0.7
-[1.0.3]: https://github.com/hal/elemento/compare/v1.0.2...v1.0.3
-[1.0.2]: https://github.com/hal/elemento/compare/v1.0.1...v1.0.2
-[1.0.1]: https://github.com/hal/elemento/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/hal/elemento/compare/v0.9.6...v1.0.0
-[0.9.6]: https://github.com/hal/elemento/compare/v0.9.5...v0.9.6
-[0.9.5]: https://github.com/hal/elemento/compare/v0.9.3...v0.9.5
-[0.9.3]: https://github.com/hal/elemento/compare/v0.9.2...v0.9.3
-[0.9.2]: https://github.com/hal/elemento/compare/v0.9.1...v0.9.2
-[0.9.1]: https://github.com/hal/elemento/compare/v0.9.0...v0.9.1
-[0.9.0]: https://github.com/hal/elemento/compare/v0.8.7...v0.9.0
-[0.8.7]: https://github.com/hal/elemento/compare/v0.8.6...v0.8.7
-[0.8.6]: https://github.com/hal/elemento/compare/v0.8.5...v0.8.6
-[0.8.5]: https://github.com/hal/elemento/compare/v0.8.4...v0.8.5
-[0.8.4]: https://github.com/hal/elemento/compare/v0.8.3...v0.8.4
-[0.8.3]: https://github.com/hal/elemento/compare/v0.8.2...v0.8.3
-[0.8.2]: https://github.com/hal/elemento/compare/v0.8.1...v0.8.2
-[0.8.1]: https://github.com/hal/elemento/compare/v0.8.0...v0.8.1
-[0.8.0]: https://github.com/hal/elemento/compare/v0.7.1...v0.8.0
-[0.7.1]: https://github.com/hal/elemento/compare/v0.7.0...v0.7.1
-[0.7.0]: https://github.com/hal/elemento/compare/v0.6.2...v0.7.0
-[0.6.2]: https://github.com/hal/elemento/compare/v0.6.1...v0.6.2
-[0.6.1]: https://github.com/hal/elemento/compare/v0.6.0...v0.6.1
-[0.6.0]: https://github.com/hal/elemento/compare/v0.5.2...v0.6.0
-[0.5.2]: https://github.com/hal/elemento/compare/v0.5.1...v0.5.2
-[0.5.1]: https://github.com/hal/elemento/compare/v0.5.0...v0.5.1
-[0.5.0]: https://github.com/hal/elemento/compare/v0.4.2...v0.5.0
-[0.4.2]: https://github.com/hal/elemento/compare/vTemplate...v0.4.2
+[Unreleased]: https://github.com/elemento-java/elemento/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/elemento-java/elemento/compare/v2.5.14...v2.6.0
+[2.5.14]: https://github.com/elemento-java/elemento/compare/v2.5.13...v2.5.14
+[2.5.13]: https://github.com/elemento-java/elemento/compare/v2.5.12...v2.5.13
+[2.5.12]: https://github.com/elemento-java/elemento/compare/v2.5.11...v2.5.12
+[2.5.11]: https://github.com/elemento-java/elemento/compare/v2.5.10...v2.5.11
+[2.5.10]: https://github.com/elemento-java/elemento/compare/v2.5.9...v2.5.10
+[2.5.9]: https://github.com/elemento-java/elemento/compare/v2.5.8...v2.5.9
+[2.5.8]: https://github.com/elemento-java/elemento/compare/v2.5.7...v2.5.8
+[2.5.7]: https://github.com/elemento-java/elemento/compare/v2.5.6...v2.5.7
+[2.5.6]: https://github.com/elemento-java/elemento/compare/v2.5.5...v2.5.6
+[2.5.5]: https://github.com/elemento-java/elemento/compare/v2.5.4...v2.5.5
+[2.5.4]: https://github.com/elemento-java/elemento/compare/v2.5.3...v2.5.4
+[2.5.3]: https://github.com/elemento-java/elemento/compare/v2.5.2...v2.5.3
+[2.5.2]: https://github.com/elemento-java/elemento/compare/v2.5.1...v2.5.2
+[2.5.1]: https://github.com/elemento-java/elemento/compare/v2.5.0...v2.5.1
+[2.5.0]: https://github.com/elemento-java/elemento/compare/v2.4.11...v2.5.0
+[2.4.11]: https://github.com/elemento-java/elemento/compare/v2.4.10...v2.4.11
+[2.4.10]: https://github.com/elemento-java/elemento/compare/v2.4.9...v2.4.10
+[2.4.9]: https://github.com/elemento-java/elemento/compare/v2.4.8...v2.4.9
+[2.4.8]: https://github.com/elemento-java/elemento/compare/v2.4.7...v2.4.8
+[2.4.7]: https://github.com/elemento-java/elemento/compare/v2.4.6...v2.4.7
+[2.4.6]: https://github.com/elemento-java/elemento/compare/v2.4.5...v2.4.6
+[2.4.5]: https://github.com/elemento-java/elemento/compare/v2.4.4...v2.4.5
+[2.4.4]: https://github.com/elemento-java/elemento/compare/v2.4.3...v2.4.4
+[2.4.3]: https://github.com/elemento-java/elemento/compare/v2.4.2...v2.4.3
+[2.4.2]: https://github.com/elemento-java/elemento/compare/v2.4.1...v2.4.2
+[2.4.1]: https://github.com/elemento-java/elemento/compare/v2.4.0...v2.4.1
+[2.4.0]: https://github.com/elemento-java/elemento/compare/v2.3.2...v2.4.0
+[2.3.2]: https://github.com/elemento-java/elemento/compare/v2.3.1...v2.3.2
+[2.3.1]: https://github.com/elemento-java/elemento/compare/v2.3.0...v2.3.1
+[2.3.0]: https://github.com/elemento-java/elemento/compare/v2.2.2...v2.3.0
+[2.2.2]: https://github.com/elemento-java/elemento/compare/v2.2.1...v2.2.2
+[2.2.1]: https://github.com/elemento-java/elemento/compare/v2.2.0...v2.2.1
+[2.2.0]: https://github.com/elemento-java/elemento/compare/v2.1.0...v2.2.0
+[2.1.0]: https://github.com/elemento-java/elemento/compare/v2.0.5...v2.1.0
+[2.0.5]: https://github.com/elemento-java/elemento/compare/v2.0.4...v2.0.5
+[2.0.4]: https://github.com/elemento-java/elemento/compare/v2.0.3...v2.0.4
+[2.0.3]: https://github.com/elemento-java/elemento/compare/v2.0.2...v2.0.3
+[2.0.2]: https://github.com/elemento-java/elemento/compare/v2.0.1...v2.0.2
+[2.0.1]: https://github.com/elemento-java/elemento/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/elemento-java/elemento/compare/v1.7.6...v2.0.0
+[1.7.6]: https://github.com/elemento-java/elemento/compare/v1.7.5...v1.7.6
+[1.7.5]: https://github.com/elemento-java/elemento/compare/v1.7.4...v1.7.5
+[1.7.4]: https://github.com/elemento-java/elemento/compare/v1.7.3...v1.7.4
+[1.7.3]: https://github.com/elemento-java/elemento/compare/v1.7.2...v1.7.3
+[1.7.2]: https://github.com/elemento-java/elemento/compare/v1.7.1...v1.7.2
+[1.7.1]: https://github.com/elemento-java/elemento/compare/v1.7.0...v1.7.1
+[1.7.0]: https://github.com/elemento-java/elemento/compare/v1.6.11...v1.7.0
+[1.6.11]: https://github.com/elemento-java/elemento/compare/v1.6.10...v1.6.11
+[1.6.10]: https://github.com/elemento-java/elemento/compare/v1.6.9...v1.6.10
+[1.6.9]: https://github.com/elemento-java/elemento/compare/v1.6.8...v1.6.9
+[1.6.8]: https://github.com/elemento-java/elemento/compare/v1.6.7...v1.6.8
+[1.6.7]: https://github.com/elemento-java/elemento/compare/v1.6.6...v1.6.7
+[1.6.6]: https://github.com/elemento-java/elemento/compare/v1.6.5...v1.6.6
+[1.6.5]: https://github.com/elemento-java/elemento/compare/v1.6.4...v1.6.5
+[1.6.4]: https://github.com/elemento-java/elemento/compare/v1.6.3...v1.6.4
+[1.6.3]: https://github.com/elemento-java/elemento/compare/v1.6.2...v1.6.3
+[1.6.2]: https://github.com/elemento-java/elemento/compare/v1.6.1...v1.6.2
+[1.6.1]: https://github.com/elemento-java/elemento/compare/v1.6.0...v1.6.1
+[1.6.0]: https://github.com/elemento-java/elemento/compare/v1.5.1...v1.6.0
+[1.5.1]: https://github.com/elemento-java/elemento/compare/v1.5.0...v1.5.1
+[1.5.0]: https://github.com/elemento-java/elemento/compare/v1.4.12...v1.5.0
+[1.4.12]: https://github.com/elemento-java/elemento/compare/v1.4.11...v1.4.12
+[1.4.11]: https://github.com/elemento-java/elemento/compare/v1.4.10...v1.4.11
+[1.4.10]: https://github.com/elemento-java/elemento/compare/v1.4.9...v1.4.10
+[1.4.9]: https://github.com/elemento-java/elemento/compare/v1.4.8...v1.4.9
+[1.4.8]: https://github.com/elemento-java/elemento/compare/v1.4.7...v1.4.8
+[1.4.7]: https://github.com/elemento-java/elemento/compare/v1.4.6...v1.4.7
+[1.4.6]: https://github.com/elemento-java/elemento/compare/v1.4.5...v1.4.6
+[1.4.5]: https://github.com/elemento-java/elemento/compare/v1.4.4...v1.4.5
+[1.4.4]: https://github.com/elemento-java/elemento/compare/v1.4.3...v1.4.4
+[1.4.3]: https://github.com/elemento-java/elemento/compare/v1.4.2...v1.4.3
+[1.4.2]: https://github.com/elemento-java/elemento/compare/v1.4.1...v1.4.2
+[1.4.1]: https://github.com/elemento-java/elemento/compare/v1.4.0...v1.4.1
+[1.4.0]: https://github.com/elemento-java/elemento/compare/v1.3.3...v1.4.0
+[1.3.3]: https://github.com/elemento-java/elemento/compare/v1.3.2...v1.3.3
+[1.3.2]: https://github.com/elemento-java/elemento/compare/v1.3.1...v1.3.2
+[1.3.1]: https://github.com/elemento-java/elemento/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/elemento-java/elemento/compare/v1.2.13...v1.3.0
+[1.2.13]: https://github.com/elemento-java/elemento/compare/v1.2.12...v1.2.13
+[1.2.12]: https://github.com/elemento-java/elemento/compare/v1.2.11...v1.2.12
+[1.2.11]: https://github.com/elemento-java/elemento/compare/v1.2.10...v1.2.11
+[1.2.10]: https://github.com/elemento-java/elemento/compare/v1.2.9...v1.2.10
+[1.2.9]: https://github.com/elemento-java/elemento/compare/v1.2.8...v1.2.9
+[1.2.8]: https://github.com/elemento-java/elemento/compare/v1.2.7...v1.2.8
+[1.2.7]: https://github.com/elemento-java/elemento/compare/v1.2.6...v1.2.7
+[1.2.6]: https://github.com/elemento-java/elemento/compare/v1.2.5...v1.2.6
+[1.2.5]: https://github.com/elemento-java/elemento/compare/v1.2.4...v1.2.5
+[1.2.4]: https://github.com/elemento-java/elemento/compare/v1.2.3...v1.2.4
+[1.2.3]: https://github.com/elemento-java/elemento/compare/v1.2.2...v1.2.3
+[1.2.2]: https://github.com/elemento-java/elemento/compare/v1.2.1...v1.2.2
+[1.2.1]: https://github.com/elemento-java/elemento/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/elemento-java/elemento/compare/v1.1.4...v1.2.0
+[1.1.4]: https://github.com/elemento-java/elemento/compare/v1.1.3...v1.1.4
+[1.1.3]: https://github.com/elemento-java/elemento/compare/v1.1.2...v1.1.3
+[1.1.2]: https://github.com/elemento-java/elemento/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/elemento-java/elemento/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/elemento-java/elemento/compare/v1.0.15...v1.1.0
+[1.0.15]: https://github.com/elemento-java/elemento/compare/v1.0.14...v1.0.15
+[1.0.14]: https://github.com/elemento-java/elemento/compare/v1.0.13...v1.0.14
+[1.0.13]: https://github.com/elemento-java/elemento/compare/v1.0.12...v1.0.13
+[1.0.12]: https://github.com/elemento-java/elemento/compare/v1.0.11...v1.0.12
+[1.0.11]: https://github.com/elemento-java/elemento/compare/v1.0.10...v1.0.11
+[1.0.10]: https://github.com/elemento-java/elemento/compare/v1.0.9...v1.0.10
+[1.0.9]: https://github.com/elemento-java/elemento/compare/v1.0.8...v1.0.9
+[1.0.8]: https://github.com/elemento-java/elemento/compare/v1.0.7...v1.0.8
+[1.0.7]: https://github.com/elemento-java/elemento/compare/v1.0.3...v1.0.7
+[1.0.3]: https://github.com/elemento-java/elemento/compare/v1.0.2...v1.0.3
+[1.0.2]: https://github.com/elemento-java/elemento/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/elemento-java/elemento/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/elemento-java/elemento/compare/v0.9.6...v1.0.0
+[0.9.6]: https://github.com/elemento-java/elemento/compare/v0.9.5...v0.9.6
+[0.9.5]: https://github.com/elemento-java/elemento/compare/v0.9.3...v0.9.5
+[0.9.3]: https://github.com/elemento-java/elemento/compare/v0.9.2...v0.9.3
+[0.9.2]: https://github.com/elemento-java/elemento/compare/v0.9.1...v0.9.2
+[0.9.1]: https://github.com/elemento-java/elemento/compare/v0.9.0...v0.9.1
+[0.9.0]: https://github.com/elemento-java/elemento/compare/v0.8.7...v0.9.0
+[0.8.7]: https://github.com/elemento-java/elemento/compare/v0.8.6...v0.8.7
+[0.8.6]: https://github.com/elemento-java/elemento/compare/v0.8.5...v0.8.6
+[0.8.5]: https://github.com/elemento-java/elemento/compare/v0.8.4...v0.8.5
+[0.8.4]: https://github.com/elemento-java/elemento/compare/v0.8.3...v0.8.4
+[0.8.3]: https://github.com/elemento-java/elemento/compare/v0.8.2...v0.8.3
+[0.8.2]: https://github.com/elemento-java/elemento/compare/v0.8.1...v0.8.2
+[0.8.1]: https://github.com/elemento-java/elemento/compare/v0.8.0...v0.8.1
+[0.8.0]: https://github.com/elemento-java/elemento/compare/v0.7.1...v0.8.0
+[0.7.1]: https://github.com/elemento-java/elemento/compare/v0.7.0...v0.7.1
+[0.7.0]: https://github.com/elemento-java/elemento/compare/v0.6.2...v0.7.0
+[0.6.2]: https://github.com/elemento-java/elemento/compare/v0.6.1...v0.6.2
+[0.6.1]: https://github.com/elemento-java/elemento/compare/v0.6.0...v0.6.1
+[0.6.0]: https://github.com/elemento-java/elemento/compare/v0.5.2...v0.6.0
+[0.5.2]: https://github.com/elemento-java/elemento/compare/v0.5.1...v0.5.2
+[0.5.1]: https://github.com/elemento-java/elemento/compare/v0.5.0...v0.5.1
+[0.5.0]: https://github.com/elemento-java/elemento/compare/v0.4.2...v0.5.0
+[0.4.2]: https://github.com/elemento-java/elemento/compare/vTemplate...v0.4.2

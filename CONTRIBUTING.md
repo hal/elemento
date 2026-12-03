@@ -10,7 +10,7 @@ If you don't have one already, head to https://github.com/
 
 ## Fork Elemento
 
-Fork https://github.com/hal/elemento into your GitHub account.
+Fork https://github.com/elemento-java/elemento into your GitHub account.
 
 ## Clone your newly forked repository onto your local machine
 
@@ -24,7 +24,7 @@ cd elemento
 This makes it easy to pull down changes in the project over time
 
 ```bash
-git remote add upstream git://github.com/hal/elemento.git
+git remote add upstream https://github.com/elemento-java/elemento.git
 ```
 
 # Development Process
@@ -45,8 +45,7 @@ git pull --rebase upstream main
 
 ## Discuss your planned changes (if you want feedback)
 
- * GitHub Issues - https://github.com/hal/elemento/issues
- * Gitter - https://gitter.im/hal/elemento
+ * GitHub Issues - https://github.com/elemento-java/elemento/issues
 
 ## Create a simple topic branch to isolate your work (recommended)
 

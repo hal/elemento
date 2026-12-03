@@ -200,7 +200,7 @@
  * <li><strong>Utility classes</strong> - {@link Id}, {@link Key}, {@link Role}, {@link InputType}, {@link ButtonType}
  * </ul>
  *
- * @see <a href="https://github.com/hal/elemento">Elemento on GitHub</a>
+ * @see <a href="https://github.com/elemento-java/elemento">Elemento on GitHub</a>
  * @see <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element">HTML Elements Reference</a>
  */
 package org.jboss.elemento;

@@ -33,7 +33,7 @@
     <packaging>pom</packaging>
     <name>Elemento BOM</name>
     <description>Bill of materials</description>
-    <url>https://hal.github.io/elemento</url>
+    <url>https://elemento-java.github.io</url>
     <inceptionYear>2023</inceptionYear>
 
     <licenses>
